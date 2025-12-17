@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Raleway', sans-serif;
+}
+
+body {
+    background-image: url(/images/bg-desktop.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    gap: 3rem;
+    width: 100%;
+}
+
+.Fylo {
+    max-width: 350px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 2rem;
+    align-items: flex-start;
+    border-radius:4px 100px 4px 4px;
+    background-color:  hsl(228, 56%, 26%);
+    box-shadow: 5px 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.Fylo img {
+    width: 60%;
+    height: auto;
+}
+
+.Fylo .icons{
+    width: 40%;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin: 0.5rem 0;
+}
+
+.Fylo .icons img {
+    width: auto;
+    height: auto;
+    padding: 0.9rem;
+    margin: 8px;
+    border-radius: 10px;
+    background-color: hsl(229, 57%, 11%);
+}
+
+.storage-info {
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 2rem  3rem;
+    background-color: hsl(228, 56%, 26%);
+    border-radius: 10px;
+    position: relative;
+    box-shadow: 5px 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.storage-left {
+    position: absolute;
+    background-color: hsl(0 0% 100%);
+    padding: 1.5rem;
+    border-radius: 10px;
+    top: -4rem;
+    right: 1.5rem;
+}
+
+.storage-left p {
+    font-size: 2rem;
+    font-weight: 700;
+    color: hsl(229, 57%, 11%);
+}
+
+
+.storage-left p  span{
+    font-size: 0.6rem;
+    font-weight: 700;
+    color: hsl(229, 7%, 55%);
+    margin: 1rem;
+}
+
+.storage-info .used-storage-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+}
+
+
+.storage-info .used-storage-info p {
+   color:  hsl(243, 100%, 93%);
+   font-weight: 400;
+}
+
+
+.storage-info .used-storage-info p span{
+   font-weight: 700;
+}
+
+.storage-info .used-storage-info .used-storage-container {
+    margin: 0.8rem 0;
+    background-color: hsla(229, 57%, 11%, 0.616);
+    padding: 0.2rem;
+    border-radius: 25px;
+}
+
+
+.storage-info .used-storage-info .used-storage-container .used-storage-bar{
+    margin: 0.2rem 0;
+    background: linear-gradient(90deg, hsl(6, 100%, 80%), hsl(335, 100%, 65%));
+    padding: 0.5rem 0;
+    border-radius: 25px;
+    position: relative;
+    width: 75%;
+}
+
+
+
+.storage-info .used-storage-info .used-storage-container .used-storage-bar::before{
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 2px;
+    transform: translateY(-50%);
+    width: 12px;
+    height: 12px;
+    background-color: hsl(243, 100%, 93%);
+    border-radius: 50%;
+}
+
+.storage-info .storage-amount {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: -1.5rem;
+    color: hsl(243, 100%, 93%);
+    font-weight: 700;
+}
+
+
+
+@media (max-width: 48rem) {
+
+    body {
+        background-image: url(/images/bg-mobile.png);
+    }
+
+    .container {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+        
+    .storage-info {
+        width: auto;
+    }
+
+        
+    .storage-left {
+        top: unset;
+        right: unset;
+        bottom: -4rem;
+        left: 30%;
+    }
+
+}
